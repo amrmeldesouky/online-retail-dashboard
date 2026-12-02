@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+.env
+.DS_Store
+.idea/
+.vscode/
+.pytest_cache/
+
+# Raw Kaggle download (large) - only the cleaned data/online_retail_clean.csv.gz is committed
+data/raw/*.csv
+data/raw/*.xlsx
